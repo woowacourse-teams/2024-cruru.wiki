@@ -8,7 +8,7 @@
 - 서비스 주소 : https://www.cruru.kr
 
 ## FE 리소스 빌드 및 배포 구조
-![FE CD 구현 다이어그램](https://github.com/user-attachments/assets/144ccb3f-d074-4591-8baa-3532f5972a6b)
+![FE CD 구현 다이어그램](https://github.com/user-attachments/assets/256ff3f1-e19b-42bc-995c-0d36f140d3a6)
 
 # CI
 ## 개요
