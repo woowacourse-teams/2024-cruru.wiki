@@ -1,9 +1,19 @@
 # AWS에서 프론트엔드 리소스 빌드 및 배포 환경 구축
+## 개요
+- 크루루의 배포용 FE 리소스 빌드는 `fe/develop` 브랜치에서 `fe/main` 브랜치로 PR이 병합된 경우 GitHub Action을 통해 자동 수행됩니다.
+- 빌드된 리소스는 AWS EC2 기반 Self-hosted Runner를 거쳐 S3로 자동 업로드되며, 해당 업로드 경로를 CloudFront가 바라보도록 설정했습니다.
+- 이처럼 코드 변경사항을 빌드, 테스트하고 AWS 기반 환경으로 배포하는 작업을 자동화하는 CD(Continuous Delivery)를 구현한 상태입니다.
+
+## 배포 정보
+- 서비스 주소 : https://www.cruru.kr
+
+## FE 리소스 빌드 및 배포 구조
+![FE CD 구현 다이어그램](https://github.com/user-attachments/assets/144ccb3f-d074-4591-8baa-3532f5972a6b)
 
 # CI
 ## 개요
 
-현재 크루루의 FE CI는 아래의 두 케이스에 대응하여 실행됩니다.
+크루루의 FE CI는 아래의 두 케이스에 대응하여 실행됩니다.
 1. 기능 브랜치에서 `fe/develop` 브랜치로 PR 생성 또는 리뷰 요청된 경우
 2. 기능 브랜치에서 `fe/develop` 브랜치로 PR이 병합된 경우
 
