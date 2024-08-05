@@ -17,7 +17,7 @@
 사용자가 임의로 입력한, **HTML 포함 콘텐츠를 렌더링하는 과정에서 XSS 공격을 방지**합니다.
 
 - WYSIWYG 에디터를 통해 입력된 데이터는 일반적으로 HTML 태그 문자가 포함된 `string` 타입으로 저장됩니다.
-- React 기반 애플리케이션 화면에 이 데이터를 렌더링하려면 [`dangerouslySetInnerHTML`  prop을 사용해야 합니다.](https://react.dev/reference/react-dom/components/common#dangerously-setting-the-inner-html) 이름에서 유추할 수 있듯이, 이는 보안적으로 위험한 방법이며, 악의적인 사용자에 의한 스크립팅 공격을 허용할 위험성이 있습니다.
+- React 기반 애플리케이션 화면에 이 데이터를 렌더링하려면 [`dangerouslySetInnerHTML`  prop을 사용해야 합니다.](https://react.dev/reference/react-dom/components/common#dangerously-setting-the-inner-html) 이름에서 유추할 수 있듯이 보안적으로 위험한 방법이며, 특히 악의적인 사용자에 의한 스크립팅 공격을 허용할 가능성이 있습니다.
 - 이러한 공격을 방지하기 위하여 별도의 HTML Sanitizer 라이브러리를 함께 도입하고자 합니다.
 
 # 라이브러리 선정 기준
@@ -58,7 +58,7 @@ Quill는 JS/TS/React에서 사용 가능한 오픈소스 WYSIWYG 에디터 라�
 
 #### [Draft.js](https://draftjs.org/)
 
-- Facebook에서 메인테이너를 맡았던 오픈소스 에디터
+- Facebook에서 공개했던 오픈소스 에디터
 - Heading, Blockquote, List 등 타이포그래피 위주로 지원했으며 React와의 직접 연동을 지원
 - 2020년 v0.11.7 버전을 끝으로 지원 중단되었으며, 한글 입력시 `onChange` 이벤트 문제로 상태값 저장이 제대로 되지 않는 이슈가 있어 후보군에서 탈락
 
