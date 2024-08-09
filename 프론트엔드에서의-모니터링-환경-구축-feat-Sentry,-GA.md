@@ -40,5 +40,3 @@ Sentry는 오류 발생 시 빠르게 대응할 수 있도록 알림 기능을 �
 특히, API 관련 오류는 사용자 경험에 큰 영향을 미치기 때문에 별도로 추적할 필요가 있습니다. 이를 위해 다음과 같은 에러 객체를 정의하여 APIError를 구분하였습니다:
 
 또한, 다음 스프린트에서는 로그인 인증 기능을 구현할 예정입니다. 이에 따라 AuthError를 구분하여 추적할 계획입니다. 이러한 오류 구분은 서비스 안정성을 높이고, 사용자 경험을 개선하는 데 도움이 될 것입니다.
-
-[[Slack](https://docs.sentry.io/organization/integrations/notification-incidents/slack/)](https://docs.sentry.io/organization/integrations/notification-incidents/slack/)
