@@ -1,8 +1,16 @@
+
+![logo-background](https://github.com/user-attachments/assets/6d5e2362-0340-4c7f-84c1-27e0ab78b923)
+
 # 서비스 이름
 
 ### 크루루 (cruru)
 
 # 크루루는 이런 서비스예요
+
+> 복잡했던
+> 리**크루**팅
+> 하**루**만에
+> 크루루!
 
 ## 주제
 
@@ -18,3 +26,11 @@
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
 | **FE** | **FE** | **FE** | **BE** | **BE** | **BE** | **BE** | **BE** |
 |[아르](https://github.com/seongjinme)| [러기](https://github.com/lurgi) | [렛서](https://github.com/llqqssttyy) | [냥인](https://github.com/cutehumanS2) | [러쉬](https://github.com/xogns1514) | [명오](https://github.com/HyungHoKim00) | [도비](https://github.com/Dobby-Kim) | [초코칩](https://github.com/Chocochip101) |
+
+
+
+# 개발 블로그
+
+저희 개발 블로그에서 프로젝트 개발기를 확인해보세요!
+
+### [팀 크루루의 개발 블로그](https://blog.cruru.kr/)
